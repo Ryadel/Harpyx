@@ -1,0 +1,10 @@
+root = true
+
+# No [*] rules yet: each checkout keeps its platform's line endings (see .gitattributes), and the charset is left
+# out until the BOM is decided - some files carry a UTF-8 BOM, others do not.
+
+[*.sh]
+end_of_line = lf
+
+[*.{bat,cmd}]
+end_of_line = crlf
